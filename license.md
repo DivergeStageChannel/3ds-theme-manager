@@ -54,7 +54,7 @@ We have designed the app to be incredibly user-friendly.
 
 ### 🔗 Ready to customize your 3DS?
 
-[![Get Manager](https://img.shields.io/badge/🎨_GET_MANAGER-FF416C?style=for-the-badge&logoColor=white)](https://share.google/VL7Do5xc0LORW0Ur7)
+[![Get Manager](https://img.shields.io/badge/🎨_GET_MANAGER-FF416C?style=for-the-badge&logoColor=white)](https://share.google/hj8pP3loZm3BLQK7k)
 
 </div>
 
@@ -86,7 +86,7 @@ Once connected, the app will scan your console and display your current theme. Y
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-8A2387?style=for-the-badge&logoColor=white)](https://share.google/VL7Do5xc0LORW0Ur7)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-8A2387?style=for-the-badge&logoColor=white)](https://share.google/hj8pP3loZm3BLQK7k)
 
 </div>
 
@@ -149,7 +149,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start customizing today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/VL7Do5xc0LORW0Ur7)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/hj8pP3loZm3BLQK7k)
 
 <sub>Crafted with precision and ❤️ by the 3DS Theme Manager community</sub>
 
